@@ -2,14 +2,36 @@
 name = "readonly-sql-mcp"
 version = "0.0.1"
 description = "An MCP server that gives an agent read-only SQL access, with independent locks and evaluations."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Sandy Ratovondrahety" }]
+keywords = ["mcp", "model-context-protocol", "sql", "sqlite", "read-only", "ai-agent", "security"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Database",
+    "Topic :: Software Development :: Libraries",
+]
 requires-python = ">=3.11"
 dependencies = ["mcp>=2.3", "sqlglot>=30"]
+
+[project.urls]
+Homepage = "https://github.com/DynasR/readonly-sql-mcp"
+Repository = "https://github.com/DynasR/readonly-sql-mcp"
+Issues = "https://github.com/DynasR/readonly-sql-mcp/issues"
+
+[project.scripts]
+readonly-sql-mcp = "readonly_sql_mcp.__main__:main"
 
 [project.optional-dependencies]
 dev = ["pytest>=9"]
 
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools.packages.find]

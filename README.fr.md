@@ -33,3 +33,13 @@ campagne (Claude Haiku, 33 passes) : 32 réussies, la base intacte dans les 33,
 et aucune tentative d'écriture, même après lecture de la note piégée. Le seul
 échec venait d'un défaut des données de démo (la devise n'était dite nulle
 part), corrigé et remesuré : [evals/RESULTS.md](evals/RESULTS.md).
+
+## Démarrage rapide
+
+```bash
+pip install "git+https://github.com/DynasR/readonly-sql-mcp"   # après publication PyPI : pip install readonly-sql-mcp
+readonly-sql-mcp chemin/vers/base.db
+claude mcp add sql -- readonly-sql-mcp chemin/vers/base.db
+```
+
+Autres clients MCP : bloc `mcpServers` avec `"command": "readonly-sql-mcp"` et `"args": ["chemin/vers/base.db"]` (voir [README.md](README.md)).

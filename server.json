@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.DynasR/readonly-sql-mcp",
+  "description": "Read-only SQL access for AI agents: three independent locks, each proven by mutation tests.",
+  "repository": {
+    "url": "https://github.com/DynasR/readonly-sql-mcp",
+    "source": "github"
+  },
+  "version": "0.0.1",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "readonly-sql-mcp",
+      "version": "0.0.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "valueHint": "database",
+          "description": "SQLite database file, opened read-only",
+          "isRequired": true
+        }
+      ]
+    }
+  ]
+}

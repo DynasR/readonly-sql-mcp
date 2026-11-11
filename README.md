@@ -10,6 +10,28 @@ on purpose.
 
 *Version française courte : [README.fr.md](README.fr.md).*
 
+## Quickstart
+
+```bash
+pip install "git+https://github.com/DynasR/readonly-sql-mcp"   # once on PyPI: pip install readonly-sql-mcp
+readonly-sql-mcp path/to/database.db                  # serves over stdio, database opened read-only
+claude mcp add sql -- readonly-sql-mcp path/to/database.db
+```
+
+Other MCP clients (for example Claude Desktop, `claude_desktop_config.json`):
+
+```json
+{
+  "mcpServers": {
+    "sql": { "command": "readonly-sql-mcp", "args": ["path/to/database.db"] }
+  }
+}
+```
+
+Tools exposed: `list_tables`, `describe_table`, `query`.
+
+<!-- mcp-name: io.github.DynasR/readonly-sql-mcp -->
+
 ## Why
 
 Letting an agent write its own SQL is useful: it answers the questions nobody
