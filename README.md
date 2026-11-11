@@ -1,3 +1,5 @@
+[![CI](https://github.com/DynasR/readonly-sql-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/DynasR/readonly-sql-mcp/actions/workflows/ci.yml)
+
 # readonly-sql-mcp
 
 An [MCP](https://modelcontextprotocol.io) server that lets an AI agent query a
