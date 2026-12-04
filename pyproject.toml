@@ -28,7 +28,7 @@ Issues = "https://github.com/DynasR/readonly-sql-mcp/issues"
 readonly-sql-mcp = "readonly_sql_mcp.__main__:main"
 
 [project.optional-dependencies]
-dev = ["pytest>=9"]
+dev = ["pytest>=9", "pytest-xdist==3.6.1"]
 
 [build-system]
 requires = ["setuptools>=77"]
